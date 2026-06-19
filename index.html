@@ -45,7 +45,6 @@ body{
     background-position:center;
 }
 
-/* subtle waving feel */
 .hero::before{
     content:"";
     position:absolute;
@@ -105,6 +104,17 @@ body{
     font-size:.9rem;
 }
 
+.free-badge{
+    display:inline-block;
+    margin-top:.6rem;
+    background:#1db954;
+    color:white;
+    padding:.35rem .8rem;
+    border-radius:999px;
+    font-weight:700;
+    font-size:.85rem;
+}
+
 .hero h1{
     font-size:clamp(2.2rem,7vw,4.5rem);
     margin-bottom:.5rem;
@@ -123,7 +133,6 @@ body{
     text-align:center;
     padding:1rem;
     font-weight:600;
-    letter-spacing:.3px;
 }
 
 /* LAYOUT */
@@ -187,16 +196,6 @@ iframe{
     border-radius:12px;
 }
 
-/* FAQ */
-.faq h3{
-    margin-top:1rem;
-    color:var(--blue);
-}
-
-.faq p{
-    margin-top:.3rem;
-}
-
 /* FOOTER */
 footer{
     background:var(--blue);
@@ -242,11 +241,13 @@ footer{
             drone light show with 125 drones set to music honoring
             America’s 250th anniversary.
         </p>
+
+        <div class="free-badge">FREE COMMUNITY EVENT</div>
     </div>
 </header>
 
 <div class="info-strip">
-    Gates Open 8:30 PM • Flag Raising 9:15 PM • Drone Show at Dusk • Harmon Field
+    Free Event • Gates Open 8:30 PM • Flag Raising 9:15 PM • Drone Show at Dusk • Harmon Field
 </div>
 
 <section>
@@ -256,6 +257,7 @@ footer{
         <div class="card">
             <p><strong>Date:</strong> June 19, 2026</p>
             <p><strong>Location:</strong> Harmon Field, Bluffton, Ohio</p>
+            <p><strong>Admission:</strong> Free</p>
             <p><strong>Drone Count:</strong> 125 synchronized drones</p>
             <p><strong>Show Duration:</strong> ~15 minutes</p>
         </div>
@@ -270,7 +272,7 @@ footer{
 
             <div class="schedule-item">
                 <div class="time">8:30 PM</div>
-                <div>Gates Open (Stadium Opens)</div>
+                <div>Gates Open</div>
             </div>
 
             <div class="schedule-item">
@@ -292,30 +294,44 @@ footer{
     </div>
 </section>
 
+<!-- PARKING -->
 <section>
     <div class="container">
-        <h2>Parking & Viewing</h2>
+        <h2>Parking</h2>
 
         <div class="card">
-
             <ul>
-                <li>Limited parking across from Harmon Field (access via Railroad St.)</li>
+                <li>Limited parking available across from Harmon Field (via Railroad St.)</li>
                 <li>Additional parking along Railroad Street</li>
-                <li>College Ave closes at the bridge at 8:30 PM</li>
-                <li>Standing room along home fence line (inside stadium)</li>
-                <li>Wheelchair viewing via concrete path</li>
+                <li>Accessible from designated entry points only</li>
+                <li>Expect congestion near 8:30 PM gate opening</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- VIEWING -->
+<section>
+    <div class="container">
+        <h2>Viewing Areas</h2>
+
+        <div class="card">
+            <ul>
+                <li>Inside stadium: standing room along home fence line</li>
+                <li>Wheelchair accessible viewing via concrete path</li>
                 <li>Outside viewing allowed along closed roads</li>
+                <li>No field seating permitted</li>
             </ul>
 
             <div class="notice">
                 Inside stadium restrictions: no coolers, folding chairs,
                 bicycles, scooters, skateboards, or non-medical mobility devices.
             </div>
-
         </div>
     </div>
 </section>
 
+<!-- LOCATION -->
 <section>
     <div class="container">
         <h2>Location</h2>
@@ -331,32 +347,26 @@ footer{
     </div>
 </section>
 
+<!-- FAQ -->
 <section>
     <div class="container">
         <h2>Frequently Asked Questions</h2>
 
-        <div class="card faq">
+        <div class="card">
 
-            <h3>When do gates open?</h3>
-            <p>8:30 PM.</p>
+            <p><strong>When do gates open?</strong><br>8:30 PM.</p><br>
 
-            <h3>When does the drone show start?</h3>
-            <p>At dusk, after the 9:15 PM flag ceremony.</p>
+            <p><strong>When does the show start?</strong><br>At dusk after the 9:15 PM ceremony.</p><br>
 
-            <h3>How long is the show?</h3>
-            <p>Approximately 15 minutes.</p>
+            <p><strong>How long is the show?</strong><br>About 15 minutes.</p><br>
 
-            <h3>Can I bring chairs or coolers?</h3>
-            <p>No. These are not permitted inside the stadium.</p>
+            <p><strong>Is it really free?</strong><br>Yes — this is a free community event.</p><br>
 
-            <h3>Where should I park?</h3>
-            <p>Railroad Street parking and limited lot across from Harmon Field.</p>
+            <p><strong>Can I bring chairs or coolers?</strong><br>No, not inside the stadium.</p><br>
 
-            <h3>Is there accessible viewing?</h3>
-            <p>Yes, via the concrete path designated for wheelchair users.</p>
+            <p><strong>Where should I park?</strong><br>Railroad Street and limited lot across from the field.</p><br>
 
-            <h3>Is outside viewing allowed?</h3>
-            <p>Yes, along closed roads and surrounding areas.</p>
+            <p><strong>Is there accessible viewing?</strong><br>Yes, via designated concrete path.</p>
 
         </div>
     </div>
